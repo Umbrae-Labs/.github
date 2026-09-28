@@ -14,5 +14,5 @@
   <h3>🌑In the umbra of the moon🌑</h3>
 </div>
 <div align="center">
-  focusing on a self-hosted, fast, privacy-first for building your game library
+  Building modern, elegant, and seamless ACGN applications
 </div>
