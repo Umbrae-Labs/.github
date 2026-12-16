@@ -9,10 +9,7 @@
 🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 -->
 
-<img width="1206" height="419" alt="98e0cca73d658bc1f269e315f29a78c2" src="https://github.com/user-attachments/assets/fdb537cc-095b-45b9-bdd5-38e5d942a79b" />
+<img width="2880" height="1000" alt="umbrae-lab-readme" src="https://github.com/user-attachments/assets/e317e939-5868-4369-9c0e-1b195d337793" />
 <div align="center">
   <h3>🌑In the umbra of the moon🌑</h3>
-</div>
-<div align="center">
-  Building modern, elegant, and seamless ACGN applications
 </div>
